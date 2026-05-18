@@ -1,0 +1,11 @@
+export { Blog } from "./Blog";
+export { CookiePolicy } from "./CookiePolicy";
+export { Footer } from "./Footer";
+export { Hero } from "./Hero";
+export { Home } from "./Home";
+export { LegalDocuments } from "./LegalDocuments";
+export { Navigation } from "./Navigation";
+export { PractitionersPage } from "./PractitionersPage";
+export { RegisterPage } from "./RegisterPage";
+export { PrivacyPolicy } from "./PrivacyPolicy";
+export { TermsAndConditions } from "./TermsAndConditions";

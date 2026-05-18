@@ -1,0 +1,169 @@
+{
+  "general": {
+    "privacyStatement": "Privacy statement",
+    "kwaliteitsstatuut": "Quality charter",
+    "klachtenreglement": "Complaints procedure",
+    "cookieNotification": "We use cookies to improve your experience and analyze our traffic. By using our website, you agree to our use of cookies. For more information, read our",
+    "cookiePolicy": "cookie policy",
+    "accept": "Accept",
+    "decline": "Decline",
+    "videoTagNotSupported": "Your browser does not support the video tag.",
+    "errors": {
+      "localizedUrls": "Failed to load translated URLs"
+    }
+  },
+
+  "home": {
+    "title": "Home",
+    "url": "/en",
+    "scrollDown": "SCROLL DOWN"
+  },
+
+  "blog": {
+    "title": "Blog",
+    "url": "/en/blog",
+    "noPosts": "No blog posts yet. Check back soon!",
+    "readMore": "Read more",
+    "backToOverview": "Back to blog overview",
+    "minRead": "min read",
+    "publishedAt": "Published on",
+    "notFound": "Blog Post Not Found",
+    "otherPosts": {
+      "heading": "More Articles",
+      "paragraph": "Discover more interesting articles"
+    }
+  },
+
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "url": "/en/privacy-policy"
+  },
+
+  "cookiePolicy": {
+    "title": "Cookie Policy",
+    "url": "/en/cookie-policy"
+  },
+
+  "termsAndConditions": {
+    "title": "Terms and Conditions",
+    "url": "/en/terms-and-conditions"
+  },
+
+  "practitioners": {
+    "title": "Find a practitioner",
+    "url": "/en/practitioners",
+    "step": "Step",
+    "of": "of",
+    "next": "Next",
+    "skip": "Skip",
+    "previous": "Previous",
+    "showResults": "Show results",
+    "noResults": "No practitioners found matching your criteria.",
+    "resultsTitle": "Matching practitioners",
+    "startOver": "Start over",
+    "formsOfTherapy": "Which forms of therapy are you looking for?",
+    "languages": "Which language(s) do you prefer?",
+    "treatments": "What do you need help with?",
+    "waitingTime": "What is the maximum waiting time you can accept?",
+    "postalCode": "What is your postal code?",
+    "postalCodePlaceholder": "e.g. 1234 AB",
+    "postalCodeInvalid": "Please enter a valid Dutch postal code (e.g. 1234 AB)",
+    "searchPlaceholder": "Search by name, profession or location...",
+    "openQuestionnaire": "Refine with questionnaire",
+    "closeQuestionnaire": "Close",
+    "clearFilters": "Show all practitioners",
+    "showingFilteredResults": "Results based on your answers",
+    "allPractitioners": "All practitioners",
+    "questionnaireTitle": "Find your matching practitioner",
+    "showDetails": "View details",
+    "closeDetails": "Close",
+    "detailAddress": "Address",
+    "detailContact": "Contact",
+    "detailAbout": "About",
+    "detailFormsOfTherapy": "Forms of therapy",
+    "detailLanguages": "Languages",
+    "detailTreatments": "Treatments",
+    "detailWaitingTime": "Waiting time",
+    "detailCv": "CV",
+    "detailProfile": "Profile text"
+  },
+
+  "register": {
+    "title": "Register",
+    "url": "/en/register",
+    "close": "Close",
+    "step": "Step",
+    "of": "of",
+    "next": "Next",
+    "skip": "Skip",
+    "previous": "Previous",
+    "submit": "Submit registration",
+    "submitting": "Sending...",
+    "success": "Thank you. Your registration has been sent successfully.",
+    "error": "Something went wrong. Please try again or contact us.",
+    "sectionGeneral": "General details",
+    "sectionAddress": "Address details",
+    "sectionIdentity": "Identity details",
+    "sectionGp": "General practitioner",
+    "end": "Done",
+    "sectionName": "Name",
+    "sectionPersonalContact": "Personal & contact",
+    "sectionPracticeAddress": "Practice address",
+    "firstName": "First name",
+    "middleName": "Middle name (optional)",
+    "lastName": "Last name",
+    "initials": "Initials",
+    "birthDate": "Date of birth",
+    "gender": "Gender",
+    "maritalStatus": "Marital status",
+    "phone": "Phone number",
+    "email": "Email address",
+    "streetName": "Street name",
+    "houseNumber": "House number",
+    "addition": "Addition (optional)",
+    "postalCode": "Postal code",
+    "city": "City",
+    "country": "Country",
+    "bsn": "BSN",
+    "documentType": "Document type",
+    "documentNumber": "Document number",
+    "gpLastName": "Last name",
+    "practice": "Practice",
+    "verwijzingUpload": "Referral from GP (optional)",
+    "genderPreferNot": "Prefer not to say",
+    "genderMale": "Male",
+    "genderFemale": "Female",
+    "genderNonBinary": "Non-binary",
+    "maritalStatusSingle": "Single",
+    "maritalStatusMarried": "Married",
+    "maritalStatusPartnership": "Registered partnership",
+    "maritalStatusDivorced": "Divorced",
+    "maritalStatusWidowed": "Widowed",
+    "documentTypeIdCard": "ID card",
+    "documentTypePassport": "Passport"
+  },
+
+  "pageNotFound": {
+    "title": "Page Not Found",
+    "paragraph": "The page you're looking for doesn't exist."
+  },
+
+  "footer": {
+    "contact": {
+      "heading": "CONTACT",
+      "email": "EMAIL",
+      "phone": "PHONE"
+    },
+    "address": {
+      "heading": "ADDRESS"
+    },
+    "quickLinks": {
+      "heading": "Quick links"
+    },
+    "socialMedia": {
+      "heading": "Follow us"
+    },
+    "crn": "CRN",
+    "vat": "VAT"
+  }
+}

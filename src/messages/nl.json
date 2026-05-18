@@ -1,0 +1,169 @@
+{
+  "general": {
+    "privacyStatement": "Privacyverklaring",
+    "kwaliteitsstatuut": "Kwaliteitsstatuut",
+    "klachtenreglement": "Klachtenreglement",
+    "cookieNotification": "Wij gebruiken cookies om uw ervaring te verbeteren en ons verkeer te analyseren. Door onze website te blijven gebruiken, stemt u in met ons gebruik van cookies. Voor meer informatie, lees ons",
+    "cookiePolicy": "cookiebeleid",
+    "accept": "Accepteren",
+    "decline": "Weigeren",
+    "videoTagNotSupported": "Uw browser ondersteunt de video-tag niet.",
+    "errors": {
+      "localizedUrls": "Vertaalde URL's laden mislukt"
+    }
+  },
+
+  "home": {
+    "title": "Home",
+    "url": "/",
+    "scrollDown": "SCROLL OMLAAG"
+  },
+
+  "blog": {
+    "title": "Blog",
+    "url": "/blog",
+    "noPosts": "Nog geen blogposts.",
+    "readMore": "Lees meer",
+    "backToOverview": "Terug naar blogoverzicht",
+    "minRead": "min lezen",
+    "publishedAt": "Gepubliceerd op",
+    "notFound": "Blog Post Niet Gevonden",
+    "otherPosts": {
+      "heading": "Meer Artikelen",
+      "paragraph": "Ontdek meer interessante artikelen"
+    }
+  },
+
+  "privacyPolicy": {
+    "title": "Privacybeleid",
+    "url": "/privacybeleid"
+  },
+
+  "cookiePolicy": {
+    "title": "Cookiebeleid",
+    "url": "/cookiebeleid"
+  },
+
+  "termsAndConditions": {
+    "title": "Algemene voorwaarden",
+    "url": "/algemene-voorwaarden"
+  },
+
+  "practitioners": {
+    "title": "Vind een behandelaar",
+    "url": "/behandelaren",
+    "step": "Stap",
+    "of": "van",
+    "next": "Volgende",
+    "skip": "Overslaan",
+    "previous": "Vorige",
+    "showResults": "Toon resultaten",
+    "noResults": "Geen behandelaren gevonden die aan uw criteria voldoen.",
+    "resultsTitle": "Passende behandelaren",
+    "startOver": "Opnieuw beginnen",
+    "formsOfTherapy": "Welke vormen van therapie zoekt u?",
+    "languages": "Welke taal/talen heeft u voorkeur?",
+    "treatments": "Waar heeft u hulp bij nodig?",
+    "waitingTime": "Wat is de maximale wachttijd die u accepteert?",
+    "postalCode": "Wat is uw postcode?",
+    "postalCodePlaceholder": "bijv. 1234 AB",
+    "postalCodeInvalid": "Vul een geldige Nederlandse postcode in (bijv. 1234 AB)",
+    "searchPlaceholder": "Zoek op naam, beroep of plaats...",
+    "openQuestionnaire": "Verfijn met vragenlijst",
+    "closeQuestionnaire": "Sluiten",
+    "clearFilters": "Toon alle behandelaren",
+    "showingFilteredResults": "Resultaten op basis van uw antwoorden",
+    "allPractitioners": "Alle behandelaren",
+    "questionnaireTitle": "Vind uw passende behandelaar",
+    "showDetails": "Bekijk details",
+    "closeDetails": "Sluiten",
+    "detailAddress": "Adres",
+    "detailContact": "Contact",
+    "detailAbout": "Over",
+    "detailFormsOfTherapy": "Vormen van therapie",
+    "detailLanguages": "Talen",
+    "detailTreatments": "Behandelingen",
+    "detailWaitingTime": "Wachttijd",
+    "detailCv": "CV",
+    "detailProfile": "Profieltekst"
+  },
+
+  "register": {
+    "title": "Aanmelden",
+    "url": "/aanmelden",
+    "close": "Sluiten",
+    "step": "Stap",
+    "of": "van",
+    "next": "Volgende",
+    "skip": "Overslaan",
+    "previous": "Vorige",
+    "submit": "Verstuur aanmelding",
+    "submitting": "Versturen...",
+    "success": "Bedankt. Uw aanmelding is succesvol verzonden.",
+    "error": "Er is iets misgegaan. Probeer het opnieuw of neem contact met ons op.",
+    "sectionGeneral": "Algemene gegevens",
+    "sectionAddress": "Adresgegevens",
+    "sectionIdentity": "Identiteitsgegevens",
+    "sectionGp": "Huisarts",
+    "end": "Klaar",
+    "sectionName": "Naam",
+    "sectionPersonalContact": "Persoonlijk & contact",
+    "sectionPracticeAddress": "Praktijkadres",
+    "firstName": "Voornaam",
+    "middleName": "Tussenvoegsel (optioneel)",
+    "lastName": "Achternaam",
+    "initials": "Voorletters",
+    "birthDate": "Geboortedatum",
+    "gender": "Geslacht",
+    "maritalStatus": "Burgerlijke staat",
+    "phone": "Telefoonnummer",
+    "email": "E-mailadres",
+    "streetName": "Straatnaam",
+    "houseNumber": "Huisnummer",
+    "addition": "Toevoeging (optioneel)",
+    "postalCode": "Postcode",
+    "city": "Plaats",
+    "country": "Land",
+    "bsn": "BSN",
+    "documentType": "Documenttype",
+    "documentNumber": "Documentnummer",
+    "gpLastName": "Achternaam",
+    "practice": "Praktijk",
+    "verwijzingUpload": "Verwijzing van huisarts (optioneel)",
+    "genderPreferNot": "Zeg ik liever niet",
+    "genderMale": "Man",
+    "genderFemale": "Vrouw",
+    "genderNonBinary": "Non-binair",
+    "maritalStatusSingle": "Ongehuwd",
+    "maritalStatusMarried": "Gehuwd",
+    "maritalStatusPartnership": "Geregistreerd partnerschap",
+    "maritalStatusDivorced": "Gescheiden",
+    "maritalStatusWidowed": "Verweduwd",
+    "documentTypeIdCard": "Identiteitskaart",
+    "documentTypePassport": "Paspoort"
+  },
+
+  "pageNotFound": {
+    "title": "Pagina Niet Gevonden",
+    "paragraph": "De pagina die u zoekt bestaat niet."
+  },
+
+  "footer": {
+    "contact": {
+      "heading": "CONTACT",
+      "email": "E-MAIL",
+      "phone": "TELEFOON"
+    },
+    "address": {
+      "heading": "ADRES"
+    },
+    "quickLinks": {
+      "heading": "Quick links"
+    },
+    "socialMedia": {
+      "heading": "Volg ons"
+    },
+    "crn": "KvK",
+    "vat": "BTW"
+  }
+}
